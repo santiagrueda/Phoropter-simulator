@@ -1,0 +1,160 @@
+{
+  "app": {
+    "title": "Simulador de Foropter",
+    "subtitle": "Herramienta de práctica para estudiantes de optometría",
+    "language": "Idioma",
+    "darkMode": "Modo oscuro"
+  },
+  "modes": {
+    "tutorial": "Tutorial",
+    "clinical": "Caso Clínico",
+    "free": "Práctica Libre"
+  },
+  "phoropter": {
+    "od": "OD (Ojo Derecho)",
+    "os": "OS (Ojo Izquierdo)",
+    "sph": "Esfera (SPH)",
+    "cyl": "Cilindro (CYL)",
+    "axis": "Eje (AXIS)",
+    "pd": "Distancia Pupilar (DP)",
+    "add": "Adición (ADD)",
+    "prism": "Prisma",
+    "va": "Agudeza Visual"
+  },
+  "auxiliary": {
+    "open": "Abierto",
+    "occluder": "Oclusor",
+    "pinhole": "Agujero Estenopeico",
+    "redFilter": "Filtro Rojo",
+    "greenFilter": "Filtro Verde",
+    "maddoxRod": "Varilla de Maddox",
+    "crossCylinder": "Cilindro Cruzado de Jackson",
+    "retLens": "Lente de Retinoscopia",
+    "polarized": "Filtro Polarizado"
+  },
+  "tooltips": {
+    "sph": "La ESFERA corrige la miopía (valores negativos) y la hipermetropía (valores positivos). Ajusta la potencia dióptrica en pasos de 0.25D. Fórmula: Vergencia = 1/distancia focal (m). Una esfera de -2.00D significa que el punto remoto del paciente está a 50cm.",
+    "cyl": "El CILINDRO corrige el astigmatismo — una condición donde la córnea tiene curvatura desigual. Se expresa siempre en negativo (convención menos). El cilindro actúa solo en un meridiano, perpendicular al eje.",
+    "axis": "El EJE indica la orientación del astigmatismo en grados (1°-180°). El eje define el meridiano donde NO actúa el cilindro. Regla: el cilindro corrige perpendicular al eje marcado.",
+    "pd": "La DISTANCIA PUPILAR es la distancia entre los centros de ambas pupilas en mm. Es crítica para alinear correctamente los centros ópticos de las lentes con los ejes visuales del paciente.",
+    "jcc": "El CILINDRO CRUZADO DE JACKSON (JCC) es una lente con dos poderes iguales pero opuestos (ej: +0.25/-0.25). Se usa para refinar el eje y la potencia del cilindro. Se presenta al paciente alternando dos posiciones ('¿1 o 2?').",
+    "occluder": "El OCLUSOR bloquea completamente la visión de un ojo para realizar refracción monocular. Es el primer paso: ocluir un ojo para examinar el otro de forma independiente.",
+    "pinhole": "El AGUJERO ESTENOPEICO reduce los rayos de luz a un haz estrecho, eliminando los efectos del error refractivo. Si la agudeza mejora con estenopeico, el problema es refractivo. Si no mejora, puede ser patológico.",
+    "maddox": "La VARILLA DE MADDOX consiste en cilindros paralelos rojos que convierten un punto de luz en una línea. Se usa para detectar y medir forias (desviaciones oculares latentes) y tropías.",
+    "redFilter": "El FILTRO ROJO se usa en pruebas de visión binocular y en el test Worth 4 puntos para evaluar fusión, supresión y diplopía.",
+    "greenFilter": "El FILTRO VERDE se combina con el rojo en pruebas duocromo (rojo-verde) basadas en aberración cromática. Si el paciente ve mejor las letras en fondo rojo → hipocorregido; fondo verde → hipercorregido.",
+    "retLens": "La LENTE DE RETINOSCOPIA (+1.50D o +2.00D) compensa la distancia de trabajo durante la retinoscopia. Se resta del valor encontrado para obtener la refracción neta."
+  },
+  "tutorial": {
+    "title": "Tutorial de Refracción Subjetiva",
+    "step": "Paso",
+    "of": "de",
+    "next": "Siguiente",
+    "prev": "Anterior",
+    "finish": "Finalizar",
+    "steps": {
+      "1": {
+        "title": "Preparación Inicial",
+        "instruction": "Coloque el oclusor en el ojo izquierdo (OS) para comenzar con la refracción monocular del ojo derecho (OD).",
+        "explanation": "Siempre comenzamos la refracción monocular con el ojo derecho por convención. Esto permite un protocolo sistemático y reproducible. El oclusor bloquea completamente la visión del otro ojo.",
+        "tip": "En la práctica real, primero se realiza retinoscopia o autorefractometría para obtener un punto de partida objetivo."
+      },
+      "2": {
+        "title": "Mejor Esfera (MPMAV)",
+        "instruction": "Ajuste la esfera hasta obtener la Máxima Plus para Máxima Agudeza Visual. Empiece nebulizando (+) y reduzca hasta la mejor visión.",
+        "explanation": "El principio MPMAV asegura que no hipercorregimos la miopía. Al nebulizar primero (agregar plus), relajamos la acomodación. Luego reducimos el plus (o aumentamos el minus) hasta la mejor agudeza. La acomodación puede enmascarar hipermetropía latente.",
+        "tip": "Agregue +1.00D sobre la refracción inicial para nebulizar, luego reduzca en pasos de -0.25D."
+      },
+      "3": {
+        "title": "Cilindro Cruzado - Eje",
+        "instruction": "Con el JCC alineado al eje del cilindro, alterne entre las dos posiciones. El paciente indica cuál es más claro (1 o 2).",
+        "explanation": "Cuando el JCC está alineado al eje, al girarlo cambia la orientación del astigmatismo. El eje se mueve hacia el meridiano de la posición que el paciente prefiere. Recuerde: el eje 'persigue los puntos rojos' del JCC.",
+        "tip": "Ajuste el eje en pasos de 15° inicialmente, luego refine en pasos de 5°."
+      },
+      "4": {
+        "title": "Cilindro Cruzado - Potencia",
+        "instruction": "Rote el JCC 45° respecto al eje del cilindro. Alterne posiciones y el paciente indica preferencia.",
+        "explanation": "En esta posición, el JCC modifica la potencia del cilindro sin cambiar el eje. Si prefiere la posición donde el minus del JCC está sobre el eje del cilindro → aumente el cilindro (-0.25D). Recuerde compensar: por cada -0.50D de cilindro añadido, agregue +0.25D de esfera.",
+        "tip": "Regla de compensación esfera-cilindro: ΔEsfera = -ΔCilindro/2"
+      },
+      "5": {
+        "title": "Refinamiento de Esfera",
+        "instruction": "Vuelva a refinar la esfera con el criterio MPMAV después de ajustar el cilindro.",
+        "explanation": "Al modificar el cilindro, el equivalente esférico cambia. Por eso debemos re-refinar la esfera. El equivalente esférico = Esfera + (Cilindro/2). Mantenga este valor lo más constante posible.",
+        "tip": "Use el test duocromo (rojo-verde) como verificación: igualdad en ambos colores = correcto."
+      },
+      "6": {
+        "title": "Repetir para OS",
+        "instruction": "Ocluya el OD y repita todo el proceso para el ojo izquierdo (OS).",
+        "explanation": "Cada ojo se refracta independientemente porque pueden tener errores refractivos muy diferentes (anisometropía). El proceso es idéntico al del OD.",
+        "tip": "No olvide desocluir el OD y ocluir el OS antes de continuar."
+      },
+      "7": {
+        "title": "Balance Binocular",
+        "instruction": "Desocluya ambos ojos. Nebulice +0.75D en ambos ojos. Use prismas disociadores o alternancia para igualar la visión.",
+        "explanation": "El balance binocular asegura que la acomodación esté equilibrada entre ambos ojos. Se nebuliza para desactivar la acomodación y se iguala la borrosidad percibida. Luego se reduce el plus en ambos ojos simultáneamente.",
+        "tip": "Si un ojo ve significativamente mejor que el otro después del balance, revise la refracción de ese ojo."
+      }
+    }
+  },
+  "clinical": {
+    "newCase": "Nuevo Caso",
+    "difficulty": "Dificultad",
+    "easy": "Fácil",
+    "medium": "Intermedio",
+    "hard": "Difícil",
+    "submit": "Enviar Resultado",
+    "patient": "Paciente",
+    "age": "Edad",
+    "complaint": "Motivo de consulta",
+    "history": "Antecedentes",
+    "autoref": "Autorefractometría",
+    "targetHidden": "Rx objetivo (oculto)",
+    "yourRx": "Tu prescripción",
+    "score": "Puntuación",
+    "grade": "Calificación",
+    "time": "Tiempo",
+    "steps": "Pasos",
+    "accuracy": "Precisión",
+    "feedback": "Retroalimentación"
+  },
+  "scoring": {
+    "excellent": "¡Excelente! Refracción precisa y eficiente.",
+    "good": "Buen trabajo. Algunas áreas de mejora.",
+    "acceptable": "Aceptable. Revisa los conceptos de cilindro y eje.",
+    "needsWork": "Necesita práctica. Revisa el tutorial paso a paso.",
+    "poor": "Requiere estudio adicional. Recomendamos repasar fundamentos.",
+    "sphError": "Error en esfera: {value}D — ",
+    "cylError": "Error en cilindro: {value}D — ",
+    "axisError": "Error en eje: {value}° — ",
+    "sphHigh": "Hipercorregiste la miopía o subcorregiste la hipermetropía.",
+    "sphLow": "Subcorregiste la miopía o hipercorregiste la hipermetropía.",
+    "cylHigh": "Muy alto cilindro. Verifica con JCC.",
+    "cylLow": "Cilindro insuficiente. El astigmatismo está subcorregido.",
+    "axisOff": "Eje incorrecto. Repasa la técnica de JCC para eje."
+  },
+  "optotype": {
+    "snellen": "Carta de Snellen",
+    "landolt": "Anillos de Landolt",
+    "tumbling": "E de Snellen",
+    "duochrome": "Test Duocromo",
+    "monocular": "Monocular",
+    "binocular": "Binocular"
+  },
+  "buttons": {
+    "start": "Iniciar",
+    "reset": "Reiniciar",
+    "hint": "Pista",
+    "showAnswer": "Mostrar Respuesta",
+    "help": "Ayuda"
+  },
+  "complaints": [
+    "Visión borrosa de lejos",
+    "Visión borrosa de cerca y lejos",
+    "Dolor de cabeza al leer",
+    "Fatiga visual al usar computador",
+    "Visión borrosa nocturna",
+    "Dificultad para ver el tablero en clase",
+    "Ve doble ocasionalmente"
+  ]
+}

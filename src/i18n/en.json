@@ -1,0 +1,160 @@
+{
+    "app": {
+        "title": "Phoropter Simulator",
+        "subtitle": "Practice tool for optometry students",
+        "language": "Language",
+        "darkMode": "Dark mode"
+    },
+    "modes": {
+        "tutorial": "Tutorial",
+        "clinical": "Clinical Case",
+        "free": "Free Practice"
+    },
+    "phoropter": {
+        "od": "OD (Right Eye)",
+        "os": "OS (Left Eye)",
+        "sph": "Sphere (SPH)",
+        "cyl": "Cylinder (CYL)",
+        "axis": "Axis (AXIS)",
+        "pd": "Pupillary Distance (PD)",
+        "add": "Addition (ADD)",
+        "prism": "Prism",
+        "va": "Visual Acuity"
+    },
+    "auxiliary": {
+        "open": "Open",
+        "occluder": "Occluder",
+        "pinhole": "Pinhole",
+        "redFilter": "Red Filter",
+        "greenFilter": "Green Filter",
+        "maddoxRod": "Maddox Rod",
+        "crossCylinder": "Jackson Cross Cylinder",
+        "retLens": "Retinoscopy Lens",
+        "polarized": "Polarized Filter"
+    },
+    "tooltips": {
+        "sph": "SPHERE corrects myopia (negative values) and hyperopia (positive values). Adjusts dioptric power in 0.25D steps. Formula: Vergence = 1/focal length (m). A sphere of -2.00D means the patient's far point is at 50cm.",
+        "cyl": "CYLINDER corrects astigmatism — a condition where the cornea has unequal curvature. Always expressed in minus (minus convention). The cylinder acts on only one meridian, perpendicular to the axis.",
+        "axis": "AXIS indicates the orientation of astigmatism in degrees (1°-180°). The axis defines the meridian where the cylinder does NOT act. Rule: the cylinder corrects perpendicular to the marked axis.",
+        "pd": "PUPILLARY DISTANCE is the distance between the centers of both pupils in mm. It is critical for correctly aligning the optical centers of the lenses with the patient's visual axes.",
+        "jcc": "The JACKSON CROSS CYLINDER (JCC) is a lens with two equal but opposite powers (e.g., +0.25/-0.25). It is used to refine the axis and power of the cylinder. Presented to the patient alternating two positions ('1 or 2?').",
+        "occluder": "The OCCLUDER completely blocks vision in one eye to perform monocular refraction. First step: occlude one eye to examine the other independently.",
+        "pinhole": "The PINHOLE reduces light rays to a narrow beam, eliminating the effects of refractive error. If acuity improves with pinhole, the problem is refractive. If it doesn't improve, it may be pathological.",
+        "maddox": "The MADDOX ROD consists of parallel red cylinders that convert a point of light into a line. Used to detect and measure phorias (latent ocular deviations) and tropias.",
+        "redFilter": "The RED FILTER is used in binocular vision tests and in the Worth 4-dot test to evaluate fusion, suppression, and diplopia.",
+        "greenFilter": "The GREEN FILTER is combined with red in duochrome (red-green) tests based on chromatic aberration. If the patient sees better on red background → undercorrected; green background → overcorrected.",
+        "retLens": "The RETINOSCOPY LENS (+1.50D or +2.00D) compensates for working distance during retinoscopy. Subtracted from the value found to obtain net refraction."
+    },
+    "tutorial": {
+        "title": "Subjective Refraction Tutorial",
+        "step": "Step",
+        "of": "of",
+        "next": "Next",
+        "prev": "Previous",
+        "finish": "Finish",
+        "steps": {
+            "1": {
+                "title": "Initial Preparation",
+                "instruction": "Place the occluder on the left eye (OS) to begin monocular refraction of the right eye (OD).",
+                "explanation": "We always begin monocular refraction with the right eye by convention. This allows for a systematic and reproducible protocol. The occluder completely blocks the other eye's vision.",
+                "tip": "In real practice, retinoscopy or autorefractometry is performed first to obtain an objective starting point."
+            },
+            "2": {
+                "title": "Best Sphere (MPMVA)",
+                "instruction": "Adjust the sphere to obtain Maximum Plus for Maximum Visual Acuity. Start by fogging (+) and reduce until best vision.",
+                "explanation": "The MPMVA principle ensures we don't overcorrect myopia. By fogging first (adding plus), we relax accommodation. Then we reduce plus (or increase minus) until best acuity. Accommodation can mask latent hyperopia.",
+                "tip": "Add +1.00D over the initial refraction to fog, then reduce in -0.25D steps."
+            },
+            "3": {
+                "title": "Cross Cylinder - Axis",
+                "instruction": "With the JCC aligned to the cylinder axis, alternate between the two positions. The patient indicates which is clearer (1 or 2).",
+                "explanation": "When the JCC is aligned to the axis, flipping it changes the astigmatism orientation. The axis moves toward the meridian of the position the patient prefers. Remember: the axis 'chases the red dots' of the JCC.",
+                "tip": "Adjust the axis in 15° steps initially, then refine in 5° steps."
+            },
+            "4": {
+                "title": "Cross Cylinder - Power",
+                "instruction": "Rotate the JCC 45° relative to the cylinder axis. Alternate positions and the patient indicates preference.",
+                "explanation": "In this position, the JCC modifies cylinder power without changing the axis. If the patient prefers the position where JCC minus is over the cylinder axis → increase cylinder (-0.25D). Remember to compensate: for every -0.50D of cylinder added, add +0.25D of sphere.",
+                "tip": "Sphere-cylinder compensation rule: ΔSphere = -ΔCylinder/2"
+            },
+            "5": {
+                "title": "Sphere Refinement",
+                "instruction": "Re-refine the sphere using MPMVA criteria after adjusting the cylinder.",
+                "explanation": "When modifying the cylinder, the spherical equivalent changes. That's why we must re-refine the sphere. Spherical equivalent = Sphere + (Cylinder/2). Keep this value as constant as possible.",
+                "tip": "Use the duochrome test (red-green) as verification: equality in both colors = correct."
+            },
+            "6": {
+                "title": "Repeat for OS",
+                "instruction": "Occlude OD and repeat the entire process for the left eye (OS).",
+                "explanation": "Each eye is refracted independently because they can have very different refractive errors (anisometropia). The process is identical to OD.",
+                "tip": "Don't forget to unocclude OD and occlude OS before continuing."
+            },
+            "7": {
+                "title": "Binocular Balance",
+                "instruction": "Unocclude both eyes. Fog +0.75D in both eyes. Use dissociation prisms or alternation to equalize vision.",
+                "explanation": "Binocular balance ensures accommodation is balanced between both eyes. Fogging deactivates accommodation and perceived blurriness is equalized. Then reduce plus in both eyes simultaneously.",
+                "tip": "If one eye sees significantly better than the other after balance, review that eye's refraction."
+            }
+        }
+    },
+    "clinical": {
+        "newCase": "New Case",
+        "difficulty": "Difficulty",
+        "easy": "Easy",
+        "medium": "Medium",
+        "hard": "Hard",
+        "submit": "Submit Result",
+        "patient": "Patient",
+        "age": "Age",
+        "complaint": "Chief Complaint",
+        "history": "History",
+        "autoref": "Autorefractometry",
+        "targetHidden": "Target Rx (hidden)",
+        "yourRx": "Your Prescription",
+        "score": "Score",
+        "grade": "Grade",
+        "time": "Time",
+        "steps": "Steps",
+        "accuracy": "Accuracy",
+        "feedback": "Feedback"
+    },
+    "scoring": {
+        "excellent": "Excellent! Precise and efficient refraction.",
+        "good": "Good job. Some areas for improvement.",
+        "acceptable": "Acceptable. Review cylinder and axis concepts.",
+        "needsWork": "Needs practice. Review the step-by-step tutorial.",
+        "poor": "Additional study required. We recommend reviewing fundamentals.",
+        "sphError": "Sphere error: {value}D — ",
+        "cylError": "Cylinder error: {value}D — ",
+        "axisError": "Axis error: {value}° — ",
+        "sphHigh": "You overcorrected myopia or undercorrected hyperopia.",
+        "sphLow": "You undercorrected myopia or overcorrected hyperopia.",
+        "cylHigh": "Cylinder too high. Verify with JCC.",
+        "cylLow": "Insufficient cylinder. Astigmatism is undercorrected.",
+        "axisOff": "Incorrect axis. Review JCC axis technique."
+    },
+    "optotype": {
+        "snellen": "Snellen Chart",
+        "landolt": "Landolt Rings",
+        "tumbling": "Tumbling E",
+        "duochrome": "Duochrome Test",
+        "monocular": "Monocular",
+        "binocular": "Binocular"
+    },
+    "buttons": {
+        "start": "Start",
+        "reset": "Reset",
+        "hint": "Hint",
+        "showAnswer": "Show Answer",
+        "help": "Help"
+    },
+    "complaints": [
+        "Blurry distance vision",
+        "Blurry vision at all distances",
+        "Headache when reading",
+        "Eye fatigue using computer",
+        "Blurry night vision",
+        "Difficulty seeing the board in class",
+        "Occasional double vision"
+    ]
+}
